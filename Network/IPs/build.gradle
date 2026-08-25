@@ -7,7 +7,7 @@ description = "Client Server Socket Example"
 task runBrowser(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   
-  main = 'SimpleBrowser'
+  mainClass = 'SimpleBrowser'
   // default args
   args 'https://devhints.io/bash' // url -- default argument
 }
@@ -17,7 +17,7 @@ task runGetNameForIP(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   group = "IPs"
   description = "Get url for IP"
-  main = 'GetNameForIP'
+  mainClass = 'GetNameForIP'
   // default args
   args '8.8.4.4' // IP -- default argument
 }
@@ -27,7 +27,7 @@ task runGetIP(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   group = "IPs"
   description = "Get IP for url"
-  main = 'GetIP'
+  mainClass = 'GetIP'
   // default args
   args 'devhints.io' // url -- default argument
 }
@@ -42,7 +42,7 @@ task DatagramReceive(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   group = "Datagram Server/Client"
   description = "Datagram Receive"
-  main = 'DatagramReceive'
+  mainClass = 'DatagramReceive'
   // default args
   args '9099' // port
 }
@@ -52,7 +52,7 @@ task DatagramSend(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   group = "Datagram Server/Client"
   description = "Datagram Send"
-  main = 'DatagramSend'
+  mainClass = 'DatagramSend'
   // default args
   args '9099' // port
   args 'my message' // message

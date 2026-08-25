@@ -2,7 +2,9 @@
 apply plugin: 'application'
 
 //define main class
-mainClassName = 'API'
+application {
+  mainClass = 'API'
+}
 
 repositories {
   mavenCentral()
@@ -15,7 +17,7 @@ dependencies{
 
 task API(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
-  main = 'API'
+  mainClass = 'API'
   // default args
   args 'kgary' // port 
 }

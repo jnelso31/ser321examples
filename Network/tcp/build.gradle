@@ -7,7 +7,7 @@ description = "TCP Client Server Example"
 task runClient(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   description = "Run Client"
-  main = 'TCPClient'
+  mainClass = 'TCPClient'
   // default args
   args 'localhost' // host
   args '9099' // port
@@ -19,7 +19,7 @@ task runClient(type: JavaExec) {
 task runServer(type: JavaExec) {
   classpath = sourceSets.main.runtimeClasspath
   description = "Run Server"
-  main = 'TCPServer'
+  mainClass = 'TCPServer'
   // default args
   args '9099' // port
   args '9' // delay

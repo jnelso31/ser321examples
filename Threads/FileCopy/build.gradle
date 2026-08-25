@@ -1,5 +1,5 @@
 apply plugin: 'application'
 application {
-    mainClassName = 'TempConvertClient'
+    mainClass = 'TempConvertClient'
     description = "File copy using threads example"
 }

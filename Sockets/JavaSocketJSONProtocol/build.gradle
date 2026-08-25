@@ -19,7 +19,7 @@ task SocketServer(type: JavaExec) {
 
   classpath = sourceSets.main.runtimeClasspath
 
-  main = 'SockServer'
+  mainClass = 'SockServer'
 }
 
 task SocketClient(type: JavaExec) {
@@ -28,6 +28,6 @@ task SocketClient(type: JavaExec) {
 
   classpath = sourceSets.main.runtimeClasspath
 
-  main = 'SockClient'
+  mainClass = 'SockClient'
   standardInput = System.in
 }
